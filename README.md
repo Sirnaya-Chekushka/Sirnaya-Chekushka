@@ -1,16 +1,15 @@
-## Hi there 👋
+# Глеб · Linux и системное администрирование
 
-<!--
-**Sirnaya-Chekushka/Sirnaya-Chekushka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+На учебных стендах настраиваю сети и службы, разбираю сбои по журналам и проверяю результат после изменений.
 
-Here are some ideas to get you started:
+## Практика в Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Arch Linux и Ubuntu (WSL2):** настройка служб через systemd, чтение журналов через journalctl.
+- **Сети:** диагностика TCP/IP и DNS, проверка слушающих портов, SSH с ключами.
+- **Веб и базы данных:** Nginx как обратный прокси, базовая практика резервного копирования и восстановления PostgreSQL.
+
+## Опубликованный проект
+
+**[Office Lab: Windows Server и Active Directory](https://github.com/Sirnaya-Chekushka/office-lab)**
+
+Развернул учебный домен на двух виртуальных машинах в Hyper-V, настроил DNS и DHCP и проверил права на общую папку с клиента Windows 11. После удаления пользователя из группы папка перестала открываться, а вход в домен по-прежнему работал. В репозитории есть описание стенда, ход проверки и скриншоты.
