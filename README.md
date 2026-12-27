@@ -18,6 +18,8 @@ Linux и системное администрирование
 
 [INC-002 · Ошибка 502 после перезапуска API](https://github.com/Sirnaya-Chekushka/Sirnaya-Chekushka/blob/main/labs/linux-permissions/inc-002.md) — как нашёл настройку, из-за которой Nginx терял доступ к Unix-сокету, и проверил исправление на четырёх запросах.
 
+[INC-003 · Табло показывало старые данные при HTTP 200](https://github.com/Sirnaya-Chekushka/Sirnaya-Chekushka/blob/main/labs/linux-systemd/inc-003.md) — как нашёл переопределение рабочего каталога в systemd и почему для проверки табло важно сравнить несколько версий данных.
+
 **[Office Lab: Windows Server и Active Directory](https://github.com/Sirnaya-Chekushka/office-lab)**
 
 Развернул учебный домен на двух виртуальных машинах в Hyper-V, настроил DNS и DHCP и проверил права на общую папку с клиента Windows 11. После удаления пользователя из группы папка перестала открываться, а вход в домен по-прежнему работал. В репозитории есть описание стенда, ход проверки и скриншоты.
