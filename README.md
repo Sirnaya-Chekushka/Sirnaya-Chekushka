@@ -20,6 +20,8 @@ Linux и системное администрирование
 
 [INC-003 · Табло показывало старые данные при HTTP 200](https://github.com/Sirnaya-Chekushka/Sirnaya-Chekushka/blob/main/labs/linux-systemd/inc-003.md) — как нашёл переопределение рабочего каталога в systemd и почему для проверки табло важно сравнить несколько версий данных.
 
+[INC-004 · Табло отвечало после остановки источника](https://github.com/Sirnaya-Chekushka/Sirnaya-Chekushka/blob/main/labs/linux-systemd/inc-004.md) — как обнаружил шестичасовой лимит работы служб и почему время остановки по календарю оказалось неожиданным.
+
 **[Office Lab: Windows Server и Active Directory](https://github.com/Sirnaya-Chekushka/office-lab)**
 
 Развернул учебный домен на двух виртуальных машинах в Hyper-V, настроил DNS и DHCP и проверил права на общую папку с клиента Windows 11. После удаления пользователя из группы папка перестала открываться, а вход в домен по-прежнему работал. В репозитории есть описание стенда, ход проверки и скриншоты.
